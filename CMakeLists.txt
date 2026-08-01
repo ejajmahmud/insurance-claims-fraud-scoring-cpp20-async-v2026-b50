@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.20)
+project(insurance_claims_fraud_scoring_cpp20_async_v2026_b50 CXX)
+
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+add_executable(insurance_claims_fraud_scoring_cpp20_async_v2026_b50 src/main.cpp)
